@@ -1,1 +1,1 @@
-Welcome to the DCDC_Manager wiki!
+The application allows complex management of source settings, displaying and storing graphs, storing voltage or current values of individual outputs into files and, of course, setting the required values of individual power converters. It will also display summary information on the operating status and power usage.
